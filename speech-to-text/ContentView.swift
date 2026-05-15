@@ -1,21 +1,10 @@
-//
-//  ContentView.swift
-//  speech-to-text
-//
-//  Created by Rimika Majumdar on 1/10/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
+    @State private var speechManager = SpeechManager()
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        TranscriptListView(speechManager: speechManager)
     }
 }
 

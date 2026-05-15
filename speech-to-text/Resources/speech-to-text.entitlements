@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Required: app sandbox for Mac App Store / sandboxed distribution -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<!-- Required: allows the app to access the microphone in sandbox mode -->
+	<key>com.apple.security.device.microphone</key>
+	<true/>
+	<!-- Required: Apple Speech framework routes audio to Apple servers by default -->
+	<key>com.apple.security.network.client</key>
+	<true/>
+</dict>
+</plist>

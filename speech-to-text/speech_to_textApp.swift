@@ -1,11 +1,5 @@
-//
-//  speech_to_textApp.swift
-//  speech-to-text
-//
-//  Created by Rimika Majumdar on 1/10/26.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct speech_to_textApp: App {
@@ -13,5 +7,6 @@ struct speech_to_textApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Transcript.self)
     }
 }

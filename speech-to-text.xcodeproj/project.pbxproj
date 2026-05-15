@@ -6,23 +6,40 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9F5398362F138DD700D192A2 /* WhisperKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9F5398352F138DD700D192A2 /* WhisperKit */; };
+		AA0010012F200D8900D192A2 /* speech_to_textApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010012F200D8900D192A2 /* speech_to_textApp.swift */; };
+		AA0010022F200D8900D192A2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010022F200D8900D192A2 /* ContentView.swift */; };
+		AA0010032F200D8900D192A2 /* Transcript.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010032F200D8900D192A2 /* Transcript.swift */; };
+		AA0010042F200D8900D192A2 /* SpeechManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010042F200D8900D192A2 /* SpeechManager.swift */; };
+		AA0010052F200D8900D192A2 /* RecordingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010052F200D8900D192A2 /* RecordingViewModel.swift */; };
+		AA0010062F200D8900D192A2 /* TranscriptListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010062F200D8900D192A2 /* TranscriptListViewModel.swift */; };
+		AA0010072F200D8900D192A2 /* TranscriptListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010072F200D8900D192A2 /* TranscriptListView.swift */; };
+		AA0010082F200D8900D192A2 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010082F200D8900D192A2 /* RecordingView.swift */; };
+		AA0010092F200D8900D192A2 /* TranscriptDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0010092F200D8900D192A2 /* TranscriptDetailView.swift */; };
+		AA00100A2F200D8900D192A2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB00100A2F200D8900D192A2 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9F5398262F138D8900D192A2 /* speech-to-text.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "speech-to-text.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0010012F200D8900D192A2 /* speech_to_textApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = speech_to_textApp.swift; sourceTree = "<group>"; };
+		BB0010022F200D8900D192A2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB0010032F200D8900D192A2 /* Transcript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transcript.swift; sourceTree = "<group>"; };
+		BB0010042F200D8900D192A2 /* SpeechManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechManager.swift; sourceTree = "<group>"; };
+		BB0010052F200D8900D192A2 /* RecordingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingViewModel.swift; sourceTree = "<group>"; };
+		BB0010062F200D8900D192A2 /* TranscriptListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptListViewModel.swift; sourceTree = "<group>"; };
+		BB0010072F200D8900D192A2 /* TranscriptListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptListView.swift; sourceTree = "<group>"; };
+		BB0010082F200D8900D192A2 /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		BB0010092F200D8900D192A2 /* TranscriptDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptDetailView.swift; sourceTree = "<group>"; };
+		BB00100A2F200D8900D192A2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		9F5398282F138D8900D192A2 /* speech-to-text */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "speech-to-text";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		9F5398232F138D8900D192A2 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9F5398362F138DD700D192A2 /* WhisperKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +49,7 @@
 		9F53981D2F138D8900D192A2 = {
 			isa = PBXGroup;
 			children = (
-				9F5398282F138D8900D192A2 /* speech-to-text */,
+				CC0010012F200D8900D192A2 /* speech-to-text */,
 				9F5398272F138D8900D192A2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +60,63 @@
 				9F5398262F138D8900D192A2 /* speech-to-text.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CC0010012F200D8900D192A2 /* speech-to-text */ = {
+			isa = PBXGroup;
+			children = (
+				BB0010012F200D8900D192A2 /* speech_to_textApp.swift */,
+				BB0010022F200D8900D192A2 /* ContentView.swift */,
+				BB00100A2F200D8900D192A2 /* Assets.xcassets */,
+				CC0010022F200D8900D192A2 /* Models */,
+				CC0010032F200D8900D192A2 /* Services */,
+				CC0010042F200D8900D192A2 /* ViewModels */,
+				CC0010052F200D8900D192A2 /* Views */,
+				CC0010062F200D8900D192A2 /* Resources */,
+			);
+			path = "speech-to-text";
+			sourceTree = SOURCE_ROOT;
+		};
+		CC0010022F200D8900D192A2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB0010032F200D8900D192A2 /* Transcript.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CC0010032F200D8900D192A2 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB0010042F200D8900D192A2 /* SpeechManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CC0010042F200D8900D192A2 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BB0010052F200D8900D192A2 /* RecordingViewModel.swift */,
+				BB0010062F200D8900D192A2 /* TranscriptListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		CC0010052F200D8900D192A2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB0010072F200D8900D192A2 /* TranscriptListView.swift */,
+				BB0010082F200D8900D192A2 /* RecordingView.swift */,
+				BB0010092F200D8900D192A2 /* TranscriptDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CC0010062F200D8900D192A2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -60,11 +134,9 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				9F5398282F138D8900D192A2 /* speech-to-text */,
-			);
 			name = "speech-to-text";
 			packageProductDependencies = (
+				9F5398352F138DD700D192A2 /* WhisperKit */,
 			);
 			productName = "speech-to-text";
 			productReference = 9F5398262F138D8900D192A2 /* speech-to-text.app */;
@@ -94,6 +166,9 @@
 			);
 			mainGroup = 9F53981D2F138D8900D192A2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9F5398342F138DD700D192A2 /* XCRemoteSwiftPackageReference "WhisperKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9F5398272F138D8900D192A2 /* Products */;
 			projectDirPath = "";
@@ -109,6 +184,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA00100A2F200D8900D192A2 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +195,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA0010012F200D8900D192A2 /* speech_to_textApp.swift in Sources */,
+				AA0010022F200D8900D192A2 /* ContentView.swift in Sources */,
+				AA0010032F200D8900D192A2 /* Transcript.swift in Sources */,
+				AA0010042F200D8900D192A2 /* SpeechManager.swift in Sources */,
+				AA0010052F200D8900D192A2 /* RecordingViewModel.swift in Sources */,
+				AA0010062F200D8900D192A2 /* TranscriptListViewModel.swift in Sources */,
+				AA0010072F200D8900D192A2 /* TranscriptListView.swift in Sources */,
+				AA0010082F200D8900D192A2 /* RecordingView.swift in Sources */,
+				AA0010092F200D8900D192A2 /* TranscriptDetailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -248,14 +333,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "speech-to-text/Resources/speech-to-text.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7KTCV84364;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app records your voice to create text notes.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app transcribes your voice using the built-in speech recognition.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -265,11 +355,14 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -278,14 +371,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "speech-to-text/Resources/speech-to-text.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7KTCV84364;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app records your voice to create text notes.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app transcribes your voice using the built-in speech recognition.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -295,11 +393,14 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -325,6 +426,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9F5398342F138DD700D192A2 /* XCRemoteSwiftPackageReference "WhisperKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/argmaxinc/WhisperKit";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9F5398352F138DD700D192A2 /* WhisperKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9F5398342F138DD700D192A2 /* XCRemoteSwiftPackageReference "WhisperKit" */;
+			productName = WhisperKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9F53981E2F138D8900D192A2 /* Project object */;
 }
